@@ -1,0 +1,236 @@
+column	block	code	family	label	form	label_tex
+T_d3di_0	T	T	Local structure	3Di angle cosine 1		3Di angle cosine 1
+T_d3di_1	T	T	Local structure	3Di angle cosine 2		3Di angle cosine 2
+T_d3di_2	T	T	Local structure	3Di angle cosine 3		3Di angle cosine 3
+T_d3di_3	T	T	Local structure	3Di angle cosine 4		3Di angle cosine 4
+T_d3di_4	T	T	Local structure	3Di angle cosine 5		3Di angle cosine 5
+T_d3di_5	T	T	Local structure	3Di angle cosine 6		3Di angle cosine 6
+T_d3di_6	T	T	Local structure	3Di angle cosine 7		3Di angle cosine 7
+T_d3di_7	T	T	Local structure	3Di partner CA distance		3Di partner CA distance
+T_d3di_8	T	T	Local structure	3Di sequence offset (capped)		3Di sequence offset (capped)
+T_d3di_9	T	T	Local structure	3Di sequence offset (log)		3Di sequence offset (log)
+S_blosum62	Smat	B	Substitution	BLOSUM62 score		BLOSUM62 score
+S_wt_hydropathy	Smat	B	Substitution	Hydropathy	w	Hydropathy$^{\mathrm{w}}$
+S_mut_hydropathy	Smat	B	Substitution	Hydropathy	m	Hydropathy$^{\mathrm{m}}$
+S_d_hydropathy	Smat	B	Substitution	Hydropathy	m-w	Hydropathy$^{\mathrm{m−w}}$
+S_wt_volume	Smat	B	Substitution	Volume	w	Volume$^{\mathrm{w}}$
+S_mut_volume	Smat	B	Substitution	Volume	m	Volume$^{\mathrm{m}}$
+S_d_volume	Smat	B	Substitution	Volume	m-w	Volume$^{\mathrm{m−w}}$
+S_wt_charge	Smat	B	Substitution	Charge	w	Charge$^{\mathrm{w}}$
+S_mut_charge	Smat	B	Substitution	Charge	m	Charge$^{\mathrm{m}}$
+S_d_charge	Smat	B	Substitution	Charge	m-w	Charge$^{\mathrm{m−w}}$
+S_wt_polarity	Smat	B	Substitution	Polarity	w	Polarity$^{\mathrm{w}}$
+S_mut_polarity	Smat	B	Substitution	Polarity	m	Polarity$^{\mathrm{m}}$
+S_d_polarity	Smat	B	Substitution	Polarity	m-w	Polarity$^{\mathrm{m−w}}$
+S_wt_helixprop	Smat	B	Substitution	Helix propensity	w	Helix propensity$^{\mathrm{w}}$
+S_mut_helixprop	Smat	B	Substitution	Helix propensity	m	Helix propensity$^{\mathrm{m}}$
+S_d_helixprop	Smat	B	Substitution	Helix propensity	m-w	Helix propensity$^{\mathrm{m−w}}$
+S_absd_volume	Smat	B	Substitution	|Volume change|		|Volume change|
+S_absd_hydropathy	Smat	B	Substitution	|Hydropathy change|		|Hydropathy change|
+S_hot_wt_A	Shot	S	Substitution	Wild-type Ala		Wild-type Ala
+S_hot_wt_C	Shot	S	Substitution	Wild-type Cys		Wild-type Cys
+S_hot_wt_D	Shot	S	Substitution	Wild-type Asp		Wild-type Asp
+S_hot_wt_E	Shot	S	Substitution	Wild-type Glu		Wild-type Glu
+S_hot_wt_F	Shot	S	Substitution	Wild-type Phe		Wild-type Phe
+S_hot_wt_G	Shot	S	Substitution	Wild-type Gly		Wild-type Gly
+S_hot_wt_H	Shot	S	Substitution	Wild-type His		Wild-type His
+S_hot_wt_I	Shot	S	Substitution	Wild-type Ile		Wild-type Ile
+S_hot_wt_K	Shot	S	Substitution	Wild-type Lys		Wild-type Lys
+S_hot_wt_L	Shot	S	Substitution	Wild-type Leu		Wild-type Leu
+S_hot_wt_M	Shot	S	Substitution	Wild-type Met		Wild-type Met
+S_hot_wt_N	Shot	S	Substitution	Wild-type Asn		Wild-type Asn
+S_hot_wt_P	Shot	S	Substitution	Wild-type Pro		Wild-type Pro
+S_hot_wt_Q	Shot	S	Substitution	Wild-type Gln		Wild-type Gln
+S_hot_wt_R	Shot	S	Substitution	Wild-type Arg		Wild-type Arg
+S_hot_wt_S	Shot	S	Substitution	Wild-type Ser		Wild-type Ser
+S_hot_wt_T	Shot	S	Substitution	Wild-type Thr		Wild-type Thr
+S_hot_wt_V	Shot	S	Substitution	Wild-type Val		Wild-type Val
+S_hot_wt_W	Shot	S	Substitution	Wild-type Trp		Wild-type Trp
+S_hot_wt_Y	Shot	S	Substitution	Wild-type Tyr		Wild-type Tyr
+S_hot_mut_A	Shot	S	Substitution	Mutant Ala		Mutant Ala
+S_hot_mut_C	Shot	S	Substitution	Mutant Cys		Mutant Cys
+S_hot_mut_D	Shot	S	Substitution	Mutant Asp		Mutant Asp
+S_hot_mut_E	Shot	S	Substitution	Mutant Glu		Mutant Glu
+S_hot_mut_F	Shot	S	Substitution	Mutant Phe		Mutant Phe
+S_hot_mut_G	Shot	S	Substitution	Mutant Gly		Mutant Gly
+S_hot_mut_H	Shot	S	Substitution	Mutant His		Mutant His
+S_hot_mut_I	Shot	S	Substitution	Mutant Ile		Mutant Ile
+S_hot_mut_K	Shot	S	Substitution	Mutant Lys		Mutant Lys
+S_hot_mut_L	Shot	S	Substitution	Mutant Leu		Mutant Leu
+S_hot_mut_M	Shot	S	Substitution	Mutant Met		Mutant Met
+S_hot_mut_N	Shot	S	Substitution	Mutant Asn		Mutant Asn
+S_hot_mut_P	Shot	S	Substitution	Mutant Pro		Mutant Pro
+S_hot_mut_Q	Shot	S	Substitution	Mutant Gln		Mutant Gln
+S_hot_mut_R	Shot	S	Substitution	Mutant Arg		Mutant Arg
+S_hot_mut_S	Shot	S	Substitution	Mutant Ser		Mutant Ser
+S_hot_mut_T	Shot	S	Substitution	Mutant Thr		Mutant Thr
+S_hot_mut_V	Shot	S	Substitution	Mutant Val		Mutant Val
+S_hot_mut_W	Shot	S	Substitution	Mutant Trp		Mutant Trp
+S_hot_mut_Y	Shot	S	Substitution	Mutant Tyr		Mutant Tyr
+R_rsa_wt	R	R	Packing	Relative solvent accessibility	w	Relative solvent accessibility$^{\mathrm{w}}$
+R_rsa_mut	R	R	Packing	Relative solvent accessibility	m	Relative solvent accessibility$^{\mathrm{m}}$
+R_rsa_d	R	R	Packing	Relative solvent accessibility	m-w	Relative solvent accessibility$^{\mathrm{m−w}}$
+R_sasa_wt	R	R	Packing	Solvent-accessible area	w	Solvent-accessible area$^{\mathrm{w}}$
+R_sasa_mut	R	R	Packing	Solvent-accessible area	m	Solvent-accessible area$^{\mathrm{m}}$
+R_sasa_d	R	R	Packing	Solvent-accessible area	m-w	Solvent-accessible area$^{\mathrm{m−w}}$
+R_sasanorm_mut	R	R	Packing	Normalized solvent-accessible area	m	Normalized solvent-accessible area$^{\mathrm{m}}$
+R_sasanorm_d	R	R	Packing	Normalized solvent-accessible area	m-w	Normalized solvent-accessible area$^{\mathrm{m−w}}$
+R_wcn_wt	R	R	Packing	Weighted contact number	w	Weighted contact number$^{\mathrm{w}}$
+R_wcn_mut	R	R	Packing	Weighted contact number	m	Weighted contact number$^{\mathrm{m}}$
+R_wcn_d	R	R	Packing	Weighted contact number	m-w	Weighted contact number$^{\mathrm{m−w}}$
+R_nheavy5_wt	R	R	Packing	Heavy atoms within 5 Å	w	Heavy atoms within 5 Å$^{\mathrm{w}}$
+R_nheavy5_mut	R	R	Packing	Heavy atoms within 5 Å	m	Heavy atoms within 5 Å$^{\mathrm{m}}$
+R_nheavy5_d	R	R	Packing	Heavy atoms within 5 Å	m-w	Heavy atoms within 5 Å$^{\mathrm{m−w}}$
+R_nheavy8_wt	R	R	Packing	Heavy atoms within 8 Å	w	Heavy atoms within 8 Å$^{\mathrm{w}}$
+R_nheavy8_mut	R	R	Packing	Heavy atoms within 8 Å	m	Heavy atoms within 8 Å$^{\mathrm{m}}$
+R_nheavy8_d	R	R	Packing	Heavy atoms within 8 Å	m-w	Heavy atoms within 8 Å$^{\mathrm{m−w}}$
+R_nheavy10_wt	R	R	Packing	Heavy atoms within 10 Å	w	Heavy atoms within 10 Å$^{\mathrm{w}}$
+R_nheavy10_mut	R	R	Packing	Heavy atoms within 10 Å	m	Heavy atoms within 10 Å$^{\mathrm{m}}$
+R_nheavy10_d	R	R	Packing	Heavy atoms within 10 Å	m-w	Heavy atoms within 10 Å$^{\mathrm{m−w}}$
+R_void6_wt	R	R	Packing	Enclosed void within 6 Å	w	Enclosed void within 6 Å$^{\mathrm{w}}$
+R_void6_mut	R	R	Packing	Enclosed void within 6 Å	m	Enclosed void within 6 Å$^{\mathrm{m}}$
+R_void6_d	R	R	Packing	Enclosed void within 6 Å	m-w	Enclosed void within 6 Å$^{\mathrm{m−w}}$
+R_void8_wt	R	R	Packing	Enclosed void within 8 Å	w	Enclosed void within 8 Å$^{\mathrm{w}}$
+R_void8_mut	R	R	Packing	Enclosed void within 8 Å	m	Enclosed void within 8 Å$^{\mathrm{m}}$
+R_void8_d	R	R	Packing	Enclosed void within 8 Å	m-w	Enclosed void within 8 Å$^{\mathrm{m−w}}$
+R_void10_wt	R	R	Packing	Enclosed void within 10 Å	w	Enclosed void within 10 Å$^{\mathrm{w}}$
+R_void10_mut	R	R	Packing	Enclosed void within 10 Å	m	Enclosed void within 10 Å$^{\mathrm{m}}$
+R_void10_d	R	R	Packing	Enclosed void within 10 Å	m-w	Enclosed void within 10 Å$^{\mathrm{m−w}}$
+H_fbcown_wt	H	H	Packing	Hydrophobic contacts, own residue	w	Hydrophobic contacts, own residue$^{\mathrm{w}}$
+H_fbcown_mut	H	H	Packing	Hydrophobic contacts, own residue	m	Hydrophobic contacts, own residue$^{\mathrm{m}}$
+H_fbcown_d	H	H	Packing	Hydrophobic contacts, own residue	m-w	Hydrophobic contacts, own residue$^{\mathrm{m−w}}$
+H_fbc5_wt	H	H	Packing	Hydrophobic contacts, 5 Å	w	Hydrophobic contacts, 5 Å$^{\mathrm{w}}$
+H_fbc5_mut	H	H	Packing	Hydrophobic contacts, 5 Å	m	Hydrophobic contacts, 5 Å$^{\mathrm{m}}$
+H_fbc5_d	H	H	Packing	Hydrophobic contacts, 5 Å	m-w	Hydrophobic contacts, 5 Å$^{\mathrm{m−w}}$
+H_fbc8_wt	H	H	Packing	Hydrophobic contacts, 8 Å	w	Hydrophobic contacts, 8 Å$^{\mathrm{w}}$
+H_fbc8_mut	H	H	Packing	Hydrophobic contacts, 8 Å	m	Hydrophobic contacts, 8 Å$^{\mathrm{m}}$
+H_fbc8_d	H	H	Packing	Hydrophobic contacts, 8 Å	m-w	Hydrophobic contacts, 8 Å$^{\mathrm{m−w}}$
+H_fbc10_wt	H	H	Packing	Hydrophobic contacts, 10 Å	w	Hydrophobic contacts, 10 Å$^{\mathrm{w}}$
+H_fbc10_mut	H	H	Packing	Hydrophobic contacts, 10 Å	m	Hydrophobic contacts, 10 Å$^{\mathrm{m}}$
+H_fbc10_d	H	H	Packing	Hydrophobic contacts, 10 Å	m-w	Hydrophobic contacts, 10 Å$^{\mathrm{m−w}}$
+H_flcown_wt	H	H	Packing	Hydrophilic contacts, own residue	w	Hydrophilic contacts, own residue$^{\mathrm{w}}$
+H_flcown_mut	H	H	Packing	Hydrophilic contacts, own residue	m	Hydrophilic contacts, own residue$^{\mathrm{m}}$
+H_flcown_d	H	H	Packing	Hydrophilic contacts, own residue	m-w	Hydrophilic contacts, own residue$^{\mathrm{m−w}}$
+H_flc5_wt	H	H	Packing	Hydrophilic contacts, 5 Å	w	Hydrophilic contacts, 5 Å$^{\mathrm{w}}$
+H_flc5_mut	H	H	Packing	Hydrophilic contacts, 5 Å	m	Hydrophilic contacts, 5 Å$^{\mathrm{m}}$
+H_flc5_d	H	H	Packing	Hydrophilic contacts, 5 Å	m-w	Hydrophilic contacts, 5 Å$^{\mathrm{m−w}}$
+H_flc8_wt	H	H	Packing	Hydrophilic contacts, 8 Å	w	Hydrophilic contacts, 8 Å$^{\mathrm{w}}$
+H_flc8_mut	H	H	Packing	Hydrophilic contacts, 8 Å	m	Hydrophilic contacts, 8 Å$^{\mathrm{m}}$
+H_flc8_d	H	H	Packing	Hydrophilic contacts, 8 Å	m-w	Hydrophilic contacts, 8 Å$^{\mathrm{m−w}}$
+H_flc10_wt	H	H	Packing	Hydrophilic contacts, 10 Å	w	Hydrophilic contacts, 10 Å$^{\mathrm{w}}$
+H_flc10_mut	H	H	Packing	Hydrophilic contacts, 10 Å	m	Hydrophilic contacts, 10 Å$^{\mathrm{m}}$
+H_flc10_d	H	H	Packing	Hydrophilic contacts, 10 Å	m-w	Hydrophilic contacts, 10 Å$^{\mathrm{m−w}}$
+H_diffown_wt	H	H	Packing	Hydrophobic minus hydrophilic contacts, own residue	w	Hydrophobic minus hydrophilic contacts, own residue$^{\mathrm{w}}$
+H_diffown_mut	H	H	Packing	Hydrophobic minus hydrophilic contacts, own residue	m	Hydrophobic minus hydrophilic contacts, own residue$^{\mathrm{m}}$
+H_diffown_d	H	H	Packing	Hydrophobic minus hydrophilic contacts, own residue	m-w	Hydrophobic minus hydrophilic contacts, own residue$^{\mathrm{m−w}}$
+H_diff5_wt	H	H	Packing	Hydrophobic minus hydrophilic contacts, 5 Å	w	Hydrophobic minus hydrophilic contacts, 5 Å$^{\mathrm{w}}$
+H_diff5_mut	H	H	Packing	Hydrophobic minus hydrophilic contacts, 5 Å	m	Hydrophobic minus hydrophilic contacts, 5 Å$^{\mathrm{m}}$
+H_diff5_d	H	H	Packing	Hydrophobic minus hydrophilic contacts, 5 Å	m-w	Hydrophobic minus hydrophilic contacts, 5 Å$^{\mathrm{m−w}}$
+H_diff8_wt	H	H	Packing	Hydrophobic minus hydrophilic contacts, 8 Å	w	Hydrophobic minus hydrophilic contacts, 8 Å$^{\mathrm{w}}$
+H_diff8_mut	H	H	Packing	Hydrophobic minus hydrophilic contacts, 8 Å	m	Hydrophobic minus hydrophilic contacts, 8 Å$^{\mathrm{m}}$
+H_diff8_d	H	H	Packing	Hydrophobic minus hydrophilic contacts, 8 Å	m-w	Hydrophobic minus hydrophilic contacts, 8 Å$^{\mathrm{m−w}}$
+H_diff10_wt	H	H	Packing	Hydrophobic minus hydrophilic contacts, 10 Å	w	Hydrophobic minus hydrophilic contacts, 10 Å$^{\mathrm{w}}$
+H_diff10_mut	H	H	Packing	Hydrophobic minus hydrophilic contacts, 10 Å	m	Hydrophobic minus hydrophilic contacts, 10 Å$^{\mathrm{m}}$
+H_diff10_d	H	H	Packing	Hydrophobic minus hydrophilic contacts, 10 Å	m-w	Hydrophobic minus hydrophilic contacts, 10 Å$^{\mathrm{m−w}}$
+F_ddg_median	F	F	Stability	Folding ddG		Folding ddG
+F_ddg_sd	F	F	Stability	Folding ddG, replicate SD		Folding ddG, replicate SD
+F_backbone_hbond_median	F	F	Stability	Backbone H-bond energy		Backbone H-bond energy
+F_backbone_hbond_sd	F	F	Stability	Backbone H-bond energy, replicate SD		Backbone H-bond energy, replicate SD
+F_sidechain_hbond_median	F	F	Stability	Side-chain H-bond energy		Side-chain H-bond energy
+F_sidechain_hbond_sd	F	F	Stability	Side-chain H-bond energy, replicate SD		Side-chain H-bond energy, replicate SD
+F_van_der_waals_median	F	F	Stability	van der Waals energy		van der Waals energy
+F_van_der_waals_sd	F	F	Stability	van der Waals energy, replicate SD		van der Waals energy, replicate SD
+F_electrostatics_median	F	F	Stability	Electrostatic energy		Electrostatic energy
+F_electrostatics_sd	F	F	Stability	Electrostatic energy, replicate SD		Electrostatic energy, replicate SD
+F_solvation_polar_median	F	F	Stability	Polar solvation energy		Polar solvation energy
+F_solvation_polar_sd	F	F	Stability	Polar solvation energy, replicate SD		Polar solvation energy, replicate SD
+F_solvation_hydrophobic_median	F	F	Stability	Hydrophobic solvation energy		Hydrophobic solvation energy
+F_solvation_hydrophobic_sd	F	F	Stability	Hydrophobic solvation energy, replicate SD		Hydrophobic solvation energy, replicate SD
+F_van_der_waals_clashes_median	F	F	Stability	van der Waals clash energy		van der Waals clash energy
+F_van_der_waals_clashes_sd	F	F	Stability	van der Waals clash energy, replicate SD		van der Waals clash energy, replicate SD
+F_entropy_sidechain_median	F	F	Stability	Side-chain entropy		Side-chain entropy
+F_entropy_sidechain_sd	F	F	Stability	Side-chain entropy, replicate SD		Side-chain entropy, replicate SD
+F_entropy_mainchain_median	F	F	Stability	Main-chain entropy		Main-chain entropy
+F_entropy_mainchain_sd	F	F	Stability	Main-chain entropy, replicate SD		Main-chain entropy, replicate SD
+F_cis_bond_median	F	F	Stability	Cis-bond energy		Cis-bond energy
+F_cis_bond_sd	F	F	Stability	Cis-bond energy, replicate SD		Cis-bond energy, replicate SD
+F_torsional_clash_median	F	F	Stability	Torsional clash		Torsional clash
+F_torsional_clash_sd	F	F	Stability	Torsional clash, replicate SD		Torsional clash, replicate SD
+F_backbone_clash_median	F	F	Stability	Backbone clash		Backbone clash
+F_backbone_clash_sd	F	F	Stability	Backbone clash, replicate SD		Backbone clash, replicate SD
+F_helix_dipole_median	F	F	Stability	Helix dipole energy		Helix dipole energy
+F_helix_dipole_sd	F	F	Stability	Helix dipole energy, replicate SD		Helix dipole energy, replicate SD
+F_disulfide_median	F	F	Stability	Disulfide energy		Disulfide energy
+F_disulfide_sd	F	F	Stability	Disulfide energy, replicate SD		Disulfide energy, replicate SD
+F_energy_ionisation_median	F	F	Stability	Ionization energy		Ionization energy
+F_energy_ionisation_sd	F	F	Stability	Ionization energy, replicate SD		Ionization energy, replicate SD
+F_ddg_range	F	F	Stability	Folding ddG, replicate range		Folding ddG, replicate range
+F_ddg_mean	F	F	Stability	Folding ddG, mean		Folding ddG, mean
+P_dE_total	P	P	Coevolution	Coevolution energy change		Coevolution energy change
+P_dE_h	P	P	Coevolution	Coevolution field change		Coevolution field change
+P_dE_J_total	P	P	Coevolution	Coevolution coupling change		Coevolution coupling change
+P_dE_J_contact	P	P	Coevolution	Coupling change, contacts		Coupling change, contacts
+P_dE_J_long	P	P	Coevolution	Coupling change, long range		Coupling change, long range
+P_coup_density	P	P	Coevolution	Coupling density		Coupling density
+P_apc_rowmax	P	P	Coevolution	Strongest coupling		Strongest coupling
+P_di_max	P	P	Coevolution	Strongest direct information		Strongest direct information
+P_neff_per_L	P	P	Coevolution	Alignment depth per column		Alignment depth per column
+P_site_rank	P	P	Coevolution	Substitution rank at site		Substitution rank at site
+P_dE_site_z	P	P	Coevolution	Energy change z at site		Energy change z at site
+P_col_occupancy	P	P	Coevolution	Alignment column occupancy		Alignment column occupancy
+SSP_pH_wt	SSP	2°	Local structure	Window helix probability	w	Window helix probability$^{\mathrm{w}}$
+SSP_pH_mut	SSP	2°	Local structure	Window helix probability	m	Window helix probability$^{\mathrm{m}}$
+SSP_pH_d	SSP	2°	Local structure	Window helix probability	m-w	Window helix probability$^{\mathrm{m−w}}$
+SSP_pE_wt	SSP	2°	Local structure	Window strand probability	w	Window strand probability$^{\mathrm{w}}$
+SSP_pE_mut	SSP	2°	Local structure	Window strand probability	m	Window strand probability$^{\mathrm{m}}$
+SSP_pE_d	SSP	2°	Local structure	Window strand probability	m-w	Window strand probability$^{\mathrm{m−w}}$
+SSP_pC_wt	SSP	2°	Local structure	Window coil probability	w	Window coil probability$^{\mathrm{w}}$
+SSP_pC_mut	SSP	2°	Local structure	Window coil probability	m	Window coil probability$^{\mathrm{m}}$
+SSP_pC_d	SSP	2°	Local structure	Window coil probability	m-w	Window coil probability$^{\mathrm{m−w}}$
+SSP_win_alpha_wt	SSP	2°	Local structure	Window helix propensity	w	Window helix propensity$^{\mathrm{w}}$
+SSP_win_alpha_mut	SSP	2°	Local structure	Window helix propensity	m	Window helix propensity$^{\mathrm{m}}$
+SSP_win_alpha_d	SSP	2°	Local structure	Window helix propensity	m-w	Window helix propensity$^{\mathrm{m−w}}$
+SSP_ctr_alpha_wt	SSP	2°	Local structure	Central helix propensity	w	Central helix propensity$^{\mathrm{w}}$
+SSP_ctr_alpha_mut	SSP	2°	Local structure	Central helix propensity	m	Central helix propensity$^{\mathrm{m}}$
+SSP_ctr_alpha_d	SSP	2°	Local structure	Central helix propensity	m-w	Central helix propensity$^{\mathrm{m−w}}$
+SSP_win_beta_wt	SSP	2°	Local structure	Window strand propensity	w	Window strand propensity$^{\mathrm{w}}$
+SSP_win_beta_mut	SSP	2°	Local structure	Window strand propensity	m	Window strand propensity$^{\mathrm{m}}$
+SSP_win_beta_d	SSP	2°	Local structure	Window strand propensity	m-w	Window strand propensity$^{\mathrm{m−w}}$
+SSP_ctr_beta_wt	SSP	2°	Local structure	Central strand propensity	w	Central strand propensity$^{\mathrm{w}}$
+SSP_ctr_beta_mut	SSP	2°	Local structure	Central strand propensity	m	Central strand propensity$^{\mathrm{m}}$
+SSP_ctr_beta_d	SSP	2°	Local structure	Central strand propensity	m-w	Central strand propensity$^{\mathrm{m−w}}$
+SSP_win_turn_wt	SSP	2°	Local structure	Window turn propensity	w	Window turn propensity$^{\mathrm{w}}$
+SSP_win_turn_mut	SSP	2°	Local structure	Window turn propensity	m	Window turn propensity$^{\mathrm{m}}$
+SSP_win_turn_d	SSP	2°	Local structure	Window turn propensity	m-w	Window turn propensity$^{\mathrm{m−w}}$
+SSP_ctr_turn_wt	SSP	2°	Local structure	Central turn propensity	w	Central turn propensity$^{\mathrm{w}}$
+SSP_ctr_turn_mut	SSP	2°	Local structure	Central turn propensity	m	Central turn propensity$^{\mathrm{m}}$
+SSP_ctr_turn_d	SSP	2°	Local structure	Central turn propensity	m-w	Central turn propensity$^{\mathrm{m−w}}$
+SSP_trunc	SSP	2°	Local structure	Window truncated at crop end		Window truncated at crop end
+MDFS_dseq_PTM	MDFS	M	Site proximity	Sequence distance to modification site		Sequence distance to modification site
+MDFS_n_PTM	MDFS	M	Site proximity	Number of modification sites		Number of modification sites
+MDFS_d3d_PTM	MDFS	M	Site proximity	3D distance to modification site		3D distance to modification site
+MDFS_nin_PTM	MDFS	M	Site proximity	Modification sites in structure		Modification sites in structure
+MDFS_dseq_LIGAND	MDFS	M	Site proximity	Sequence distance to ligand site		Sequence distance to ligand site
+MDFS_n_LIGAND	MDFS	M	Site proximity	Number of ligand sites		Number of ligand sites
+MDFS_d3d_LIGAND	MDFS	M	Site proximity	3D distance to ligand site		3D distance to ligand site
+MDFS_nin_LIGAND	MDFS	M	Site proximity	Ligand sites in structure		Ligand sites in structure
+MDFS_dseq_DISULFIDE	MDFS	M	Site proximity	Sequence distance to disulfide site		Sequence distance to disulfide site
+MDFS_n_DISULFIDE	MDFS	M	Site proximity	Number of disulfide sites		Number of disulfide sites
+MDFS_d3d_DISULFIDE	MDFS	M	Site proximity	3D distance to disulfide site		3D distance to disulfide site
+MDFS_nin_DISULFIDE	MDFS	M	Site proximity	Disulfide sites in structure		Disulfide sites in structure
+MDFS_dseq_CATALYTIC	MDFS	M	Site proximity	Sequence distance to catalytic site		Sequence distance to catalytic site
+MDFS_n_CATALYTIC	MDFS	M	Site proximity	Number of catalytic sites		Number of catalytic sites
+MDFS_d3d_CATALYTIC	MDFS	M	Site proximity	3D distance to catalytic site		3D distance to catalytic site
+MDFS_nin_CATALYTIC	MDFS	M	Site proximity	Catalytic sites in structure		Catalytic sites in structure
+MDFS_has_CATALYTIC	MDFS	M	Site proximity	Has catalytic site		Has catalytic site
+MDFS_has_LIGAND	MDFS	M	Site proximity	Has ligand site		Has ligand site
+MDFS_has_PTM	MDFS	M	Site proximity	Has modification site		Has modification site
+MDFS_has_DISULFIDE	MDFS	M	Site proximity	Has disulfide site		Has disulfide site
+MDFS_dseq_PTM_log	MDFS	M	Site proximity	Sequence distance to modification site (log)		Sequence distance to modification site (log)
+MDFS_d3d_PTM_log	MDFS	M	Site proximity	3D distance to modification site (log)		3D distance to modification site (log)
+MDFS_dseq_LIGAND_log	MDFS	M	Site proximity	Sequence distance to ligand site (log)		Sequence distance to ligand site (log)
+MDFS_d3d_LIGAND_log	MDFS	M	Site proximity	3D distance to ligand site (log)		3D distance to ligand site (log)
+MDFS_dseq_DISULFIDE_log	MDFS	M	Site proximity	Sequence distance to disulfide site (log)		Sequence distance to disulfide site (log)
+MDFS_d3d_DISULFIDE_log	MDFS	M	Site proximity	3D distance to disulfide site (log)		3D distance to disulfide site (log)
+MDFS_dseq_CATALYTIC_log	MDFS	M	Site proximity	Sequence distance to catalytic site (log)		Sequence distance to catalytic site (log)
+MDFS_d3d_CATALYTIC_log	MDFS	M	Site proximity	3D distance to catalytic site (log)		3D distance to catalytic site (log)

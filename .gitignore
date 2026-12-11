@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# outputs: created by the run scripts, not stored in the repository
+results/
+expected/
+tables/
+figures/
+data/reference_descriptors.tsv.gz
